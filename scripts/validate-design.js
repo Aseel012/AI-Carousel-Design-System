@@ -1,14 +1,4 @@
-/**
- * Design Validation Script
- * Usage: node validate-design.js path/to/carousel.html
- *
- * Runs lightweight checks against the design principles in
- * docs/DESIGN_PRINCIPLES.md:
- *  - required slide dimensions present
- *  - no leftover [PLACEHOLDER] brackets
- *  - slide-number tags present
- *  - basic contrast sanity check (very rough heuristic)
- */
+
 const fs = require('fs');
 const path = require('path');
 

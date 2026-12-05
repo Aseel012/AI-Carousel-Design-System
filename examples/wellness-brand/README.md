@@ -8,3 +8,4 @@ Add:
 - `prompts.txt` (the exact image-generation prompts used)
 
 Reference `docs/NICHE_GUIDES.md` for this niche's color palette and visual language.
+

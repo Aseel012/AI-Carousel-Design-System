@@ -71,6 +71,7 @@ no text, no watermarks
   return prompts;
 }
 
+
 // Generate HTML template
 function generateHTML(niche, slides, theme) {
   const config = CONFIG.niches[niche];
